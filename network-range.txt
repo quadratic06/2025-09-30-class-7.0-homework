@@ -1,0 +1,17 @@
+us-east-2 Network address : 10.129.0.0/16
+Subnet Mask : 255.255.0.0
+
+Public subnet CIDR block in us-east-2a : 10.129.1.0/24
+Public subnet CIDR block in us-east-2b : 10.129.2.0/24
+Public subnet CIDR block in us-east-2c : 10.129.3.0/24
+Subnet Mask : 255.255.255.0
+
+Private subnet CIDR block in us-east-2a : 10.129.11.0/24
+Private subnet CIDR block in us-east-2b : 10.129.12.0/24
+Private subnet CIDR block in us-east-2c : 10.129.13.0/24
+Subnet Mask : 255.255.255.0
+
+Private subnet CIDR block in us-east-2a : 10.129.101.0/24
+Private subnet CIDR block in us-east-2b : 10.129.102.0/24
+Private subnet CIDR block in us-east-2c : 10.129.103.0/24
+Subnet Mask : 255.255.255.0
